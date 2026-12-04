@@ -12,4 +12,4 @@ For issues in the Graphify CLI or its local MCP server, see the [Graphify CLI se
 
 Do not open a public GitHub issue for security vulnerabilities.
 
-Email founders@graphify.com with a description of the issue, how to reproduce it, and its potential impact.
+Email safi@graphify.com with a description of the issue, how to reproduce it, and its potential impact.
