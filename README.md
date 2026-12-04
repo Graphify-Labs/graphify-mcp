@@ -4,6 +4,8 @@ Connect your AI assistant to Graphify's hosted code knowledge graph. Search inde
 
 This repository contains public connection documentation for the **Graphify hosted MCP service**. The hosted server implementation is maintained privately. This repository does not contain or distribute that implementation.
 
+The Apache 2.0 licence covers the documentation and configuration in this repository, not the hosted Graphify service.
+
 - **Endpoint:** `https://api.graphify.com/mcp`
 - **Transport:** Streamable HTTP
 - **Authentication:** Graphify OAuth through your browser
@@ -120,6 +122,7 @@ Tool discovery alone does not verify repository access or the accuracy of a part
 
 - [MCP documentation](https://graphify.com/mcp)
 - [Contact support](https://graphify.com/contact) · support@graphify.com
+- [Security](SECURITY.md)
 - [Privacy policy](https://graphify.com/privacy)
 - [Terms of service](https://graphify.com/terms)
 
