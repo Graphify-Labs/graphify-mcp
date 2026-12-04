@@ -98,6 +98,6 @@ and retry login. Do not share tokens or private source in public issue reports.
 [Privacy policy](https://graphify.com/privacy) ·
 [Terms of service](https://graphify.com/terms) · support@graphify.com
 
-The integration bundle files are licensed under the MIT License. Graphify names,
+The integration bundle files are licensed under the Apache License 2.0. Graphify names,
 logos, trademarks, service marks, hosted service code, hosted infrastructure,
 and private backend implementation are not relicensed by this package.
