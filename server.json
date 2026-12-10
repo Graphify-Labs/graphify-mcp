@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Graphify-Labs/graphify",
+  "description": "Shared context for your codebase: a hosted code knowledge graph over MCP. Free plan, OAuth sign-up.",
+  "title": "Graphify",
+  "repository": {
+    "url": "https://github.com/Graphify-Labs/graphify-mcp",
+    "source": "github"
+  },
+  "version": "0.1.2",
+  "websiteUrl": "https://graphify.com/mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Graphify-Labs/graphify-cursor-plugin/d33fafa025441d928ba6372f13348b6d885deb07/plugins/graphify/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.graphify.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "com.graphify": {
+        "authentication": {
+          "authorizationServerMetadataUrl": "https://api.graphify.com/.well-known/oauth-authorization-server",
+          "dynamicClientRegistration": true,
+          "type": "oauth2"
+        },
+        "documentationUrl": "https://graphify.com/mcp",
+        "privacyPolicyUrl": "https://graphify.com/privacy",
+        "supportEmail": "founders@graphify.com",
+        "supportUrl": "https://graphify.com/contact",
+        "termsOfServiceUrl": "https://graphify.com/terms"
+      }
+    }
+  }
+}
