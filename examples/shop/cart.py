@@ -1,0 +1,15 @@
+"""A tiny shopping cart used only to exercise Graphify reviews."""
+
+
+def cart_total(items, discount_percent):
+    total = 0
+    for item in items:
+        total += item["price"] * item["qty"]
+    return total - total * discount_percent / 100
+
+
+def remove_item(items, item_id):
+    for i in range(len(items)):
+        if items[i]["id"] == item_id:
+            del items[i]
+    return items

@@ -1,0 +1,3 @@
+# Marks a machine-generated client so reviews skip it.
+examples/shop/api_client.py linguist-generated=true
+fixtures/generated.json linguist-generated=true
