@@ -13,3 +13,10 @@ def remove_item(items, item_id):
         if items[i]["id"] == item_id:
             del items[i]
     return items
+
+
+def price_of(items, item_id):
+    for item in items:
+        if item["id"] == item_id:
+            return item["price"]
+    return items[0]["price"]

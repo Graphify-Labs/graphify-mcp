@@ -11,3 +11,7 @@ def average_price(prices):
 def first_item(items=[]):
     items.append(None)
     return items[0]
+
+
+def parse_qty(text):
+    return int(text.strip()) / 0
