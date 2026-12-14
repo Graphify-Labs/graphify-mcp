@@ -20,3 +20,9 @@ def price_of(items, item_id):
         if item["id"] == item_id:
             return item["price"]
     return items[0]["price"]
+
+
+def apply_coupon(total, code):
+    if code == "SAVE10":
+        return total * 0.9
+    return total - len(code)
