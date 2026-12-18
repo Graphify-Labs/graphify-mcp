@@ -56,6 +56,28 @@ Alternatively, use this VS Code configuration in `.vscode/mcp.json`:
 
 No password or access token belongs in this file. Let the client complete OAuth and manage its credentials. See [VS Code's MCP instructions](https://code.visualstudio.com/docs/agent-customization/mcp-servers) for current UI and configuration options.
 
+## Connect in Cline
+
+1. In Cline, open **MCP Servers** and choose the **Remote Servers** tab.
+2. Name the server `graphify`, enter `https://api.graphify.com/mcp`, choose **Streamable HTTP**, and add it.
+3. On the `graphify` row, select **Authenticate** and complete the Graphify browser sign-in.
+4. Confirm Graphify tools are listed, then ask Cline to list your Graphify repositories.
+
+The same entry in `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "graphify": {
+      "type": "streamableHttp",
+      "url": "https://api.graphify.com/mcp"
+    }
+  }
+}
+```
+
+Leave headers empty. In Cline CLI, run `cline mcp add graphify https://api.graphify.com/mcp --transport http`, then run `cline mcp` and choose **Authorize OAuth**. Agent-readable steps are in [llms-install.md](llms-install.md).
+
 ## Connect in other MCP clients
 
 Client-specific packages and setup instructions:
